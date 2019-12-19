@@ -1,4 +1,4 @@
-Tesla vehicles currently appear to be rather picky with respect to which cards it will pair with. This page lists cards that have been tested and known to work or known to not work.
+Tesla vehicles currently appear to be rather picky with respect to which cards it will pair with. This page lists cards that have been tested and known to work or known to not work. This page will be updated periodically with additional results.
 
 ## Known to Work ##
 
