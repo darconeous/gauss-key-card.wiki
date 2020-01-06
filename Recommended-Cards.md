@@ -9,7 +9,7 @@ J3H145-DI from [Almex Ltd.](https://secure.smartcardsource.com/J3H145-DI.html) |
 
 ## Known to *NOT* Work ##
 
-It remains somewhat unclear what exactly is preventing the following cards from pairing with the vehicle: Perhaps the vehicle doesn't like cards with short UIDs, or the card isn't responding quickly enough. One thing is clear though: they don't work with the current version of Gauss Key Card.
+These cards have been confirmed to not be usable:
 
 Card Name/Source | Problem
 -----------------|------------------------------
