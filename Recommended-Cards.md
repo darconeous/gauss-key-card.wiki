@@ -9,7 +9,7 @@ J3H145-DI from [Almex Ltd.](https://secure.smartcardsource.com/J3H145-DI.html) |
 
 ## Known to *NOT* Work ##
 
-These cards have been confirmed to not be usable:
+These cards have been confirmed to be either unable to load the applet or not pair properly with a vehicle:
 
 Card Name/Source | Problem
 -----------------|------------------------------
